@@ -221,7 +221,7 @@ nav ul li a:hover::after{
 }
 
 .certificates-gallery{
-   display: grid;
+  display: grid;
   grid-template-columns: repeat(auto-fit,minmax(250px ,1fr));
   grid-gap: 40px;
   margin-top: 50px;
@@ -397,23 +397,24 @@ form input ,form textarea{
   }
 
   nav ul {
-    flex-direction: column;
-    position: fixed;
-    top: 0;
-    right: -100%;
-    width: 100%;
-    height: 100vh;
-    background: rgba(0, 0, 0, 0.95);
-    padding-top: 80px;
-    text-align: center;
-    transition: right 0.3s ease;
-    z-index: 1000;
+    position: static;
+    height: auto;
+    width: auto;
+    background: transparent;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    padding-top: 0;
+    z-index: auto;
+    transition: none;
   }
 
   nav ul li {
-    display: block;
-    margin: 20px 0;
-  }
+  display: inline-block;
+  margin: 10px 20px;
+}
+  
+
 
 
 
