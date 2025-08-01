@@ -12,17 +12,7 @@ body{
   background-color: #080808;
   color: #fff;
 }
-/* #header {
-  width: 100%;
-  height: 100vh;
-  background-image: url('WhatsApp\ Image\ 2025-07-08\ at\ 20.33.54_aa7c1e13.jpg');
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: right center;
-  display: flex;
-  align-items: center;
-  padding-left: 50px;
-} */
+
 
   
 .container{
@@ -375,83 +365,62 @@ form input ,form textarea{
   font-weight: 300;
   margin-top: 20px;
 }
-/* ------------css for small screen-- */
-/* Hide mobile icons (menu and close) by default */
-.mobile-icon {
-  display: none;
-}
 
 /* Show them only on mobile (screen ≤ 600px) */
 /* By default - hide menu icons (for larger screens) */
-.mobile-icon {
+/* Default: hide mobile icons */
+nav .mobile-icon {
   display: none;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+  z-index: 1002;
 }
 
-/* Only show on small screens (like mobile phones) */
+/* Mobile responsive styles */
 @media only screen and (max-width: 600px) {
-  .mobile-icon {
-    display: block;
-    font-size: 25px;
-    cursor: pointer;
-    color: white;
-  }
-
   nav ul {
-    position: static;
-    height: auto;
-    width: auto;
-    background: transparent;
+    background: #ff004f;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 200px;
+    height: 100vh;
+    padding-top: 60px;
     display: flex;
-    flex-direction: row;
-    justify-content: flex-end;
-    padding-top: 0;
-    z-index: auto;
-    transition: none;
+    flex-direction: column;
+    text-align: center;
+    transition: right 0.3s ease-in-out;
+    z-index: 1000;
   }
 
   nav ul li {
-  display: inline-block;
-  margin: 10px 20px;
-}
-  
-
-
-
-
-  .sub-title {
-    font-size: 40px;
+    margin: 20px 0;
   }
 
-  .about-col-1,
-  .about-col-2 {
-    flex-basis: 100%;
+  nav ul.show {
+    right: 0;
   }
 
-  .about-col-1 {
-    margin-bottom: 30px;
+  nav .mobile-icon {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 20px;
   }
 
-  .about-col-2 {
-    font-size: 14px;
+  nav .fa-circle-xmark {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: none;
   }
 
-  .tab-links {
-    font-size: 16px;
-    margin-right: 20px;
+  nav ul.show ~ .fa-circle-xmark {
+    display: block;
   }
 
-  .contact-left,
-  .contact-right {
-    flex-basis: 100%;
+  nav ul.show ~ .fa-bars {
+    display: none;
   }
-
-  .copyright {
-    font-size: 14px;
-  }
-}
-
-#msg {
-  display: block;
-  margin-top: 10px;
-  font-size: 16px;
 }

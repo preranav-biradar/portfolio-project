@@ -26,6 +26,7 @@
 
 
 
+
         <div class="header-text">
 <h1>Hello, I'm <span>Prerana Biradar</span></h1>
 
@@ -210,7 +211,7 @@
     <div class="contact-left">
       <h1 class="sub-title">Contact me</h1>
       <p><i class="fa-solid fa-envelope"></i>preranabiradar6@gmail.com</p>
-      <p><i class="fa-solid fa-phone"></i>012345678</p>
+      
       <div class="social-icons">
         <a href="https://www.linkedin.com/in/prerana-biradar-a5643b267/"><i class="fa-brands fa-linkedin"></i></a>
         <a href="https://github.com/preranav-biradar"><i class="fa-brands fa-github"></i></a>
@@ -258,15 +259,15 @@
 <script>
   var sidemen = document.getElementById("sidemenu");
 
-  function openmenu() {
-    sidemen.style.right = "0";
-    document.body.style.overflow = "hidden";
-  }
+ function openmenu() {
+  sidemen.classList.add("show");
+  document.body.style.overflow = "hidden";
+}
 
-  function closemenu() {
-    sidemen.style.right = "-100%";
-    document.body.style.overflow = "auto";
-  }
+function closemenu() {
+  sidemen.classList.remove("show");
+  document.body.style.overflow = "auto";
+}
 </script>
 
 <script>
