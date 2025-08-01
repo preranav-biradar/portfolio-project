@@ -17,21 +17,18 @@
     <li><a href="#header" onclick="closemenu()">Home</a></li>
     <li><a href="#about" onclick="closemenu()">About</a></li>
     <li><a href="#services" onclick="closemenu()">Services</a></li>
+     <li><a href="#projects"onclick="closemenu()">projects</a></li>
     <li><a href="#certificates" onclick="closemenu()">Certificates</a></li>
     <li><a href="#contact" onclick="closemenu()">Contact</a></li>
     <i class="fa-solid fa-circle-xmark mobile-icon" onclick="closemenu()"></i>
   </ul>
   <i class="fa-solid fa-bars mobile-icon" onclick="openmenu()"></i>
 </nav>
-
-
-
-
         <div class="header-text">
 <h1>Hello, I'm <span>Prerana Biradar</span></h1>
 
-  <p>FullStack Developer</p>
-  <p>Data Analyst</p>
+  <p>FullStack Developer | Data Analyst</p>
+  <p>IoT Enthusiast</p>
 </div>
       </div>
 
@@ -47,10 +44,7 @@
       <div class="about-col-2">
         <h1 class="sub-title">About Me</h1>
         <p>
-          Final-year E&TC Engineering Student | Aspiring Data Analyst & Full-Stack Developer.
-          Passionate about data analysis, problem-solving, and building impactful tech solutions.
-          Proficient in C++, Python, SQL, and MERN stack with hands-on experience in tools like
-          NumPy, Pandas, Matplotlib, and Seaborn.
+          I am a fourth-year E&TC engineering student with a strong interest in web development and data analysis. Proficient in MERN stack, Python, C++, SQL, and analytics tools such as Excel, Power BI, Tableau, NumPy, and Pandas, I focus on building responsive applications and deriving actionable insights from complex datasets.
         </p>
 
         <div class="tab-titles">
@@ -61,10 +55,11 @@
 <div class="tab-contents active-tab" id="skills">
  <ul>
 
-  <li><span>Web Development</span><br>Building responsive websites using HTML, CSS, JS</li>
-  <li><span>Data Analysis</span><br>Analyzing data using Python, Excel, Pandas</li>
-  <li><span>IoT Projects</span><br>Working with ESP8266, sensors & microcontrollers</li>
-  <li><span>React JS</span><br>Building dynamic frontend apps</li>
+ <li><span>Web Development</span><br>Building responsive and dynamic websites using HTML, CSS, JavaScript, and the MERN stack.</li>
+<li><span>Data Analysis</span><br>Performing data analysis and visualization using Python, ML techniques, Power BI, and Tableau.</li>
+<li><span>IoT Projects</span><br>Developing IoT solutions using ESP8266, sensors, and microcontrollers.</li>
+<li><span>WordPress</span><br>Creating dynamic and customizable websites with WordPress.</li>
+
   
 </ul>
 
@@ -72,9 +67,13 @@
 <div class="tab-contents" id="Experience">
  <ul>
 
-<li><span>Full-Stack Development</span><br>Built Desi Delights using Node.js, Express, MongoDB</li>
-<li><span>Authentication & Image Upload</span><br>Implemented login/signup and recipe image uploads</li>
-<li><span>Internship</span><br>Completed 6-week solo project under EY-GDS Edunet Foundation</li>
+<li><span>Full-Stack Development Intern – Edunet Foundation</span><br>
+Desi Delights: Built a full-stack recipe-sharing site with user authentication, image uploads, and a feedback system. Developed REST APIs, managed data in MongoDB, and deployed a responsive UI.</li>
+
+<li><span>Data Analysis Intern – Novitech R&D Pvt Ltd</span><br>
+Created dashboard's, ML projects and real time projects during a 1-month internship, implementing data visualization and analysis to support decision-making.</li>
+
+
 
 </ul>
 
@@ -82,9 +81,9 @@
 <div class="tab-contents" id="Education">
  <ul>
 
-<li><span>2022-2026</span><br>Trinity College Of Engineering and Research,Pune</li>
-<li><span>2020-2022</span><br>Shivaji Mahavidyalaya ,Udgir</li>
-<li><span>2015-2020</span><br>Shymalal Memorial High School,Udgir</li>
+<li><span>2022-2026</span><br>Bachelor of Engineering in Electronics And Telecommunication<br>Trinity College Of Engineering and Research,Pune</li>
+<li><span>2020-2022</span><br> 12th Grade (HSC)<br>Shivaji Mahavidyalaya ,Udgir</li>
+<li><span>2015-2020</span><br> 10th Grade (SSC)<br>Shymalal Memorial High School,Udgir</li>
 
 </ul>
 
@@ -104,25 +103,90 @@
       <div>
         <i class="fa-solid fa-code"></i>
         <h2>Web Development</h2>
-        <p>I can build responsive and interactive websites using HTML, CSS, JavaScript, and React.</p>
-        <a href="#">learn more</a>
+        <p>Building responsive and scalable web applications using the MERN stack and WordPress, focusing on intuitive interfaces and seamless functionality.</p>
+        
       </div>
       <div>
         <i class="fas fa-chart-line"></i> 
 
         <h2>Data Analysis</h2>
-        <p>I can clean, analyze, and visualize datasets using Python (Pandas, Matplotlib, Seaborn) and Excel.</p>
-        <a href="#">learn more</a>
+        <p>Analyzing and visualizing data with Python,ML, Excel, Power BI, and Tableau to generate actionable insights and support decision-making..</p>
+        
       </div>
       <div>
         <i class="fas fa-satellite-dish"></i>
         <h2>IoT & Embedded Projects</h2>
-        <p>I’ve built working prototypes using ESP8266 and sensors, like a voice-controlled water dispenser.</p>
-        <a href="#">learn more</a>
+        <p>Creating IoT and embedded solutions using ESP8266, microcontrollers, and sensors to automate real-world tasks.</p>
+        
       </div>
     </div>
   </div>
 </div>
+
+<!-- Projects Section -->
+<div id="projects">
+  <div class="container">
+    <h1 class="sub-title">My Projects</h1>
+    <div class="projects-list">
+
+      <div class="project-card">
+        <img src="desi.png" alt="Desi Delights Project" class="project-img">
+        <h2>Desi Delights</h2>
+      </div>
+
+      <div class="project-card">
+        <img src="shopping.png"alt="Shopping Mart Project" class="project-img" onclick="openPopup('https://dreamy-macaron-9dd3c9.netlify.app/')">
+        <h2>Shopping Mart</h2>
+      </div>
+
+      <div class="project-card">
+        <img src="travel.png" alt="Explore India’s Soul Project" class="project-img">
+        <h2>Explore India’s Soul</h2>
+      </div>
+
+      <div class="project-card">
+        <img src="water.png" alt="Voice-Based Water Dispenser" class="project-img">
+        <h2>Voice-Based Hot & Cold Water Dispenser</h2>
+      </div>
+
+      <div class="project-card">
+        <img src="dashboard.png" alt="Excel Dashboard Project" class="project-img">
+        <h2>Excel Dashboard</h2>
+      </div>
+
+      <div class="project-card">
+  <img src="feeding hands.png" 
+       alt="Feeding Hands Project" 
+       class="project-img" 
+       onclick="openPopup('https://feedinghands-7dt1.onrender.com/listings')">
+  <h2>Feeding Hands</h2>
+</div>
+
+
+    </div>
+  </div>
+</div>
+
+<!-- Popup Modal -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closePopup()">&times;</span>
+    <iframe id="popup-frame" src="" frameborder="0"></iframe>
+  </div>
+</div>
+
+<script>
+function openPopup(link) {
+  document.getElementById("popup").style.display = "flex";
+  document.getElementById("popup-frame").src = link;
+}
+function closePopup() {
+  document.getElementById("popup").style.display = "none";
+  document.getElementById("popup-frame").src = "";
+}
+</script>
+
+
 
 <!-- Certificates Section -->
 <div id="certificates">
@@ -199,6 +263,34 @@
              <a href="#"><i class="fa-solid fa-link"></i></a>
         </div>
       </div>
+         <div class="certificate-card">
+        <img src="POWERBI.png"alt="POWERBI">
+        
+        <div class="layer">
+          <h3>Power BI Certificate</h3>
+          <p>Certified in data visualization and analytics, creating interactive dashboards and actionable insights using Power BI.</p>
+             <a href="#"><i class="fa-solid fa-link"></i></a>
+        </div>
+      </div>
+         <div class="certificate-card">
+        <img src="MERN.png"alt="MERN STACK">
+        
+        <div class="layer">
+          <h3>MERN Stack </h3>
+          <p>Completed hands-on training in full-stack web development, building dynamic and responsive applications using MongoDB, Express.js, React, and Node.js</p>
+             <a href="#"><i class="fa-solid fa-link"></i></a>
+        </div>
+      </div>
+         <div class="certificate-card">
+        <img src="trophy .jpg" alt="Essay Writing">
+        
+        <div class="layer">
+          <h3>Academic Excellence Award</h3>
+          <p>
+Awarded Certificate & Trophy for achieving 9.67 SGPA in third year, recognizing outstanding academic performance.</p>
+             
+        </div>
+      </div>
 
     </div>
   </div>
@@ -212,6 +304,9 @@
       <h1 class="sub-title">Contact me</h1>
       <p><i class="fa-solid fa-envelope"></i>preranabiradar6@gmail.com</p>
       
+
+      <p><i class="fa-solid fa-phone"></i>8208300701</p>
+
       <div class="social-icons">
         <a href="https://www.linkedin.com/in/prerana-biradar-a5643b267/"><i class="fa-brands fa-linkedin"></i></a>
         <a href="https://github.com/preranav-biradar"><i class="fa-brands fa-github"></i></a>
@@ -258,16 +353,6 @@
 </script>
 <script>
   var sidemen = document.getElementById("sidemenu");
-
- function openmenu() {
-  sidemen.classList.add("show");
-  document.body.style.overflow = "hidden";
-}
-
-function closemenu() {
-  sidemen.classList.remove("show");
-  document.body.style.overflow = "auto";
-}
 </script>
 
 <script>
